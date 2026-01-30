@@ -1,4 +1,4 @@
-# 🧠 EDA Mate (v0.1 Alpha)
+# 🧠 EDA Mate (v0.2 Alpha)
 
 > **Your Local AI Workbench for Eval, Decision & Analysis.**
 > (专为 AI 产品经理打造的本地化评估与决策工作台)
@@ -96,8 +96,8 @@
 ## 🚀 快速开始 (Getting Started)
 
 ### 📥 用户安装 (Installation)
-目前提供 Windows 版本 (v0.1 Alpha)。
-请前往 [Releases](https://github.com/Anonymity588/EDA/releases) 下载最新的安装包 `EDA-Mate-Setup-0.1.0.exe`。
+目前提供 Windows 版本 (v0.2 Alpha)。
+请前往 [Releases](https://github.com/Anonymity588/EDA/releases) 下载最新的安装包 `EDA-Mate-Setup-0.2.0.exe`。
 
 ### 💻 本地开发 (Development)
 如果您是开发者，想要参与贡献或进行二次开发：
